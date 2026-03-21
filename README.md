@@ -1,6 +1,6 @@
 # John Rothman
 
-IT Engineer focused on computer vision and deep metric learning. 5+ years building, training, and deploying models in production.
+IT Engineer.  6+ years building, training, and deploying models in production.
 
 ## Selected Projects
 
