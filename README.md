@@ -1,6 +1,6 @@
 # John Rothman
 
-AI/ML Engineer focused on computer vision and deep metric learning. 5+ years building, training, and deploying models in production.
+IT Engineer focused on computer vision and deep metric learning. 5+ years building, training, and deploying models in production.
 
 ## Selected Projects
 
